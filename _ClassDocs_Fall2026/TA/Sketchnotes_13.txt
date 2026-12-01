@@ -25,9 +25,9 @@ Look at:
 
 
 
-[] Quiz ch ??? Questions
+[x] Quiz ch 18 23 Questions
 [] Nickname/Pronouns check
-[] New highlights link
-[] download all and upload to box
-[] add favorites to highlights on box
-[] type out reflections
+[x] New highlights link
+[x] download all and upload to box
+[x] add favorites to highlights on box
+[x] type out reflections
